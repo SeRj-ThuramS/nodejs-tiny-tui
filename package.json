@@ -1,0 +1,40 @@
+{
+  "name": "tiny-tui",
+  "version": "1.0.0",
+  "description": "Zero-dependency component-based TUI framework for Node.js and Linux TTY",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./ansi": "./src/ansi.js",
+    "./components": "./src/components/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "tui",
+    "cli",
+    "terminal",
+    "tty",
+    "components",
+    "flexbox"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeRj-ThuramS/nodejs-tiny-tui"
+  },
+  "homepage": "https://github.com/SeRj-ThuramS/nodejs-tiny-tui",
+  "bugs": {
+    "url": "https://github.com/SeRj-ThuramS/nodejs-tiny-tui"
+  },
+  "license": "MIT"
+}
