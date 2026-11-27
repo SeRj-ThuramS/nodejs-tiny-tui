@@ -15,7 +15,7 @@ A lightweight, zero-dependency, component-based Terminal User Interface (TUI) fr
 Clone the repository or install it locally in your project:
 
 ```bash
-npm install ./path/to/tiny-tui
+npm i tiny-tui
 ```
 
 ## Quick Start
