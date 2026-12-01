@@ -1,6 +1,6 @@
 {
   "name": "tiny-tui",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Zero-dependency component-based TUI framework for Node.js and Linux TTY",
   "type": "module",
   "main": "./src/index.js",

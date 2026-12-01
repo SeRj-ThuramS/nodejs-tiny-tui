@@ -62,6 +62,10 @@ const app = new App(new MainScreen(() => app.exit()));
 app.start();
 ```
 
+## Showcase / Built with `tiny-tui`
+
+- **[Dual-Pane Terminal File Manager](https://github.com/SeRj-ThuramS/nodejs-tiny-tui-file-manager)** — A Midnight Commander–style dual-pane file manager written using `tiny-tui`, featuring directory browsing, sorting, and file operations (copy, move, delete).
+
 ## Core API & Components
 
 ### `App` & `Component`
@@ -103,7 +107,3 @@ The test suite uses the built-in Node.js test runner (`node:test`) with zero ext
 ```bash
 npm test
 ```
-
-## License
-
-MIT
