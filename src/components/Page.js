@@ -29,6 +29,11 @@ export class Page extends Component {
         }
     }
 
+    /**
+     * @param {number} [width]
+     * @param {number} [height]
+     * @returns {string[]}
+     */
     render(width, height) {
         return [];
     }

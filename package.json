@@ -1,18 +1,26 @@
 {
   "name": "tiny-tui",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "Zero-dependency component-based TUI framework for Node.js and Linux TTY",
   "type": "module",
-  "main": "./src/index.js",
+  "main": "./build/tiny-tui.mjs",
+  "types": "./build/tiny-tui.d.mts",
   "exports": {
-    ".": "./src/index.js",
+    ".": {
+      "types": "./build/tiny-tui.d.mts",
+      "import": "./build/tiny-tui.mjs",
+      "default": "./build/tiny-tui.mjs"
+    },
     "./ansi": "./src/ansi.js",
     "./components": "./src/components/index.js"
   },
   "scripts": {
+    "build": "esbuild ./src/index.js --bundle --minify --keep-names --platform=node --format=esm --banner:js=\"import { createRequire } from 'module'; const require = createRequire(import.meta.url);\" --outfile=build/tiny-tui.mjs && dts-bundle-generator -o build/tiny-tui.d.mts src/index.js",
+    "prepublishOnly": "npm run build && npm test",
     "test": "node --test"
   },
   "files": [
+    "build/",
     "src/",
     "README.md",
     "LICENSE"
@@ -36,5 +44,10 @@
   "bugs": {
     "url": "https://github.com/SeRj-ThuramS/nodejs-tiny-tui"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "dts-bundle-generator": "^10.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^6.0.3"
+  }
 }

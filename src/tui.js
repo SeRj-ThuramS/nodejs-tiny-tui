@@ -32,6 +32,12 @@ export class Component {
     }
 
     onKey(key) {}
+
+    /**
+     * @param {number} [width]
+     * @param {number} [height]
+     * @returns {string[]}
+     */
     render(width, height) { return []; }
 }
 
